@@ -32,10 +32,10 @@
     "@vitest/coverage-v8": "^5.1.2",
     "vitest": "^5",
     "typescript": "~5.9",
-    "hono": "^4"
+    "hono": "^5"
   },
   "peerDependencies": {
-    "hono": "^4"
+    "hono": "^5"
   },
   "author": "Renzo Franceschini <rennf93@guard-core.com>",
   "license": "MIT",
