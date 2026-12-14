@@ -30,7 +30,7 @@
     "zod": "^4.6"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "tsup": "^8",
     "tsx": "^4.23.15",
