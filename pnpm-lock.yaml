@@ -89,10 +89,10 @@ importers:
         version: link:../../packages/hono
       '@hono/node-server':
         specifier: ^2.1.11
-        version: 2.1.11(hono@4.13.23)
+        version: 2.1.11(hono@4.13.26)
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^4.13.26
+        version: 4.13.26
     devDependencies:
       tsx:
         specifier: ^4.20.6
@@ -251,7 +251,7 @@ importers:
         version: 5.1.2(vitest@5.1.2)
       hono:
         specifier: ^4
-        version: 4.13.23
+        version: 4.13.26
       tsup:
         specifier: ^8
         version: 8.5.1(postcss@8.5.32)(tsx@4.23.15)(typescript@5.9.3)
@@ -1281,8 +1281,8 @@ packages:
     resolution: {integrity: sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==}
     hasBin: true
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   http-errors@2.0.1:
@@ -2021,9 +2021,9 @@ snapshots:
       '@fastify/forwarded': 3.1.2
       ipaddr.js: 2.5.0
 
-  '@hono/node-server@2.1.11(hono@4.13.23)':
+  '@hono/node-server@2.1.11(hono@4.13.26)':
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.26
 
   '@ioredis/commands@1.5.1': {}
 
@@ -2688,7 +2688,7 @@ snapshots:
 
   he@1.2.0: {}
 
-  hono@4.13.23: {}
+  hono@4.13.26: {}
 
   http-errors@2.0.1:
     dependencies:
