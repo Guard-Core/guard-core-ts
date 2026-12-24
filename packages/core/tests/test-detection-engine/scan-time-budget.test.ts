@@ -240,8 +240,8 @@ describe('the budget counts CPU time, not wall time', () => {
   it('does not charge another task\'s CPU burned while the pass is suspended', async () => {
     const burn = (ms: number): Promise<void> => new Promise((resolve) => {
       setImmediate(() => {
-        const end = performance.now() + ms;
-        while (performance.now() < end) { /* busy wait */ }
+        const end = cpuSeconds() + ms / 1000;
+        while (cpuSeconds() < end) { /* CPU time, because a busy machine gives less CPU per wall ms */ }
         resolve();
       });
     });
