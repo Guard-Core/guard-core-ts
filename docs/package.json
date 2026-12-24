@@ -20,6 +20,8 @@
     "typedoc-plugin-markdown": "^4.11.0"
   },
   "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
     "postcss-nested": "^7.0.2"
   }
 }
