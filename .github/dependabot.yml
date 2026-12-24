@@ -39,3 +39,7 @@ updates:
         versions: [">=9"]
       - dependency-name: vite
         versions: [">=8"]
+      # The Hono adapter's peer range is ^4. Hono 5 is a planned change of its
+      # own, because raising the range drops every app that is still on Hono 4.
+      - dependency-name: hono
+        versions: [">=5"]
